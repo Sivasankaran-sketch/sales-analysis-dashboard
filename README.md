@@ -24,4 +24,4 @@ This project analyzes sales data using Microsoft Excel to identify sales trends 
 - Data Visualization
 
 ## Author
-Siva Sankaran
+Siva Sankaran K
